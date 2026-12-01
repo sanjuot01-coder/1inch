@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1inch Network - DeFi Aggregation</title>
+    
+    <!-- Phosphor Icons for UI icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!--Start of Tawk.to Script - Optimized for Auto-Popup-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+
+    // Official method to auto-maximize the chat window immediately upon loading
+    // This avoids the "Reconnecting" issue caused by delayed connection attempts
+    Tawk_API.onBeforeLoad = function(){
+        Tawk_API.maximize();
+    };
+
+    // Optional: Customize widget position to ensure it doesn't overlap your buttons
+    Tawk_API.customStyle = {
+        visibility: {
+            desktop: {
+                position: 'br',
+                xOffset: 20,
+                yOffset: 20
+            },
+            mobile: {
+                position: 'br',
+                xOffset: 10,
+                yOffset: 10
+            }
+        }
+    };
+
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/6a79f52eccab7e1d4937dd0f/1jvm6bghf';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="#" class="logo">1inch<span>™</span></a>
+            <div class="nav-selector">
+                Personal <i class="ph ph-caret-down"></i>
+            </div>
+        </div>
+        <div class="nav-center">
+            <a href="#" class="active">Swap</a>
+            <a href="#">Trade <i class="ph ph-caret-down"></i></a>
+            <a href="#">Terminal</a>
+            <a href="#">Aqua <i class="ph ph-caret-down"></i></a>
+            <a href="#">Portfolio</a>
+        </div>
+        <div class="nav-right">
+            <button class="btn-connect">Connect wallet</button>
+            <button class="icon-btn"><i class="ph ph-bell"></i></button>
+            <button class="icon-btn"><i class="ph ph-squares-four"></i></button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <!-- Floating Badges -->
+        <div class="floating-badge badge-1">
+            <i class="ph ph-currency-eth" style="font-size:24px;"></i>
+            <div class="badge-text">
+                <strong>ETH</strong>
+                <span>Pay with</span>
+            </div>
+        </div>
+        <div class="floating-badge badge-2">
+            <i class="ph ph-currency-btc" style="font-size:24px; color:#f7931a;"></i>
+            <div class="badge-text">
+                <strong>BNB</strong>
+                <span>Receive</span>
+            </div>
+        </div>
+        <div class="floating-badge badge-3">
+            <i class="ph ph-currency-usd" style="font-size:24px; color:#26a17b;"></i>
+            <div class="badge-text">
+                <strong>USDT</strong>
+                <span>Pay with</span>
+            </div>
+        </div>
+        <div class="floating-badge badge-4">
+            <i class="ph ph-currency-circle-dollar" style="font-size:24px; color:#2775ca;"></i>
+            <div class="badge-text">
+                <strong>USDC</strong>
+                <span>Receive</span>
+            </div>
+        </div>
+
+        <h1 class="fade-in">Swap crypto tokens<br>at the best rates</h1>
+        <button class="btn-primary fade-in">Swap crypto</button>
+
+        <!-- Mock Widget -->
+        <div class="swap-widget fade-in">
+            <div class="swap-header">Pay on Ethereum</div>
+            <div class="swap-amount">10.53274 USDC</div>
+            <div style="margin-top:20px; border-top: 1px solid #222; padding-top: 20px;">
+                <div class="swap-header">You receive</div>
+                <div class="swap-amount">0.0034 ETH</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- GAS-FREE SECTION -->
+    <section class="section">
+        <div class="gas-free-container fade-in">
+            <div class="gas-free-text">
+                <div style="font-size: 40px; margin-bottom: 20px;"><i class="ph ph-gas-pump"></i></div>
+                <h2>Gas-free swaps</h2>
+                <p>Place your order in a few clicks - with zero gas fees - and pay in tokens, not gas.</p>
+            </div>
+            <div class="gas-free-stats">
+                <div class="stat-row">
+                    <span>01</span>
+                    <span>02</span>
+                    <span>03</span>
+                    <button class="btn-connect" style="margin-left:auto; padding: 8px 15px; font-size:12px;">Swap now</button>
+                </div>
+                <div class="stat-row">
+                    <span>01</span>
+                    <span>02</span>
+                    <span>03</span>
+                    <button class="btn-connect" style="margin-left:auto; padding: 8px 15px; font-size:12px; background:transparent; border:1px solid #333; color:#fff;">Get started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CROSS-CHAIN SECTION -->
+    <section class="section cross-chain-container">
+        <h2 class="cross-chain-title fade-in">Swap tokens across<br>13+ chains - without bridging</h2>
+        
+        <div class="chain-grid fade-in">
+            <div class="chain-icon"><i class="ph ph-currency-eth"></i></div>
+            <div class="chain-icon"><i class="ph ph-currency-btc"></i></div>
+            <div class="chain-icon"><i class="ph ph-polygon"></i></div>
+            <div class="chain-icon"><i class="ph ph-coin"></i></div>
+            <div class="chain-icon"><i class="ph ph-currency-circle-dollar"></i></div>
+            <div class="chain-icon"><i class="ph ph-circles-three-plus"></i></div>
+            <div class="chain-icon"><i class="ph ph-arrow-square-out"></i></div>
+            <div class="chain-icon"><i class="ph ph-globe"></i></div>
+            <div class="chain-icon"><i class="ph ph-wallet"></i></div>
+            <div class="chain-icon"><i class="ph ph-shield-check"></i></div>
+        </div>
+    </section>
+
+    <!-- STATS BANNER -->
+    <section class="stats-banner">
+        <div class="stats-content">
+            <h2>1inch powers DeFi<br><span style="color:var(--text-muted); font-size: 16px;">From the first DEX aggregator to intent-based cross-chain swaps - 1inch is building the future of finance.</span></h2>
+            
+            <div class="stats-numbers fade-in">
+                <div class="stat-item">
+                    <h3>$811B+</h3>
+                    <p>Swap volume</p>
+                </div>
+                <div class="stat-item">
+                    <h3>264M+</h3>
+                    <p>Total swaps</p>
+                </div>
+                <div class="stat-item">
+                    <h3>27M+</h3>
+                    <p>Wallets connected</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDS SECTION -->
+    <section class="section" style="padding-bottom: 0;">
+        <h2 class="section-title fade-in">for everything you do with<br>crypto</h2>
+        
+        <div class="cards-grid">
+            <div class="feature-card fade-in">
+                <div>
+                    <h3>Run crypto from your pocket</h3>
+                    <p>A secure and simple wallet in one DeFi wallet app.</p>
+                </div>
+                <button class="feature-btn">Get Wallet</button>
+            </div>
+            <div class="feature-card fade-in">
+                <div>
+                    <h3>Track your crypto portfolio</h3>
+                    <p>Track your crypto portfolio, analyze PnL & liquidity protocols, and discover DeFi staking.</p>
+                </div>
+                <button class="feature-btn">Explore</button>
+            </div>
+            <div class="feature-card fade-in">
+                <div>
+                    <h3>Buy crypto with a card</h3>
+                    <p>Pay with your bank card or Apple Pay, and get crypto instantly.</p>
+                </div>
+                <button class="feature-btn">Buy crypto</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-container">
+        <div class="faq-header fade-in">
+            <h2>Questions? Answers.</h2>
+            <a href="#" style="color:var(--text-muted); font-size:14px; display:flex; align-items:center; gap:5px;">Show more <i class="ph ph-caret-down"></i></a>
+        </div>
+        
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question">
+                    What is DeFi?
+                    <i class="ph ph-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    DeFi (Decentralized Finance) is a system of financial applications built on blockchain networks that operate without central intermediaries.
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    What is a DeFi exchange?
+                    <i class="ph ph-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    A DeFi exchange, or DEX, is a peer-to-peer marketplace where users can trade cryptocurrencies directly without handing over control of their funds to a central authority.
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is 1inch a DeFi exchange?
+                    <i class="ph ph-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    1inch is a DEX aggregator. It scans multiple decentralized exchanges to find the best possible prices and routes for your trades.
+                </div>
+            </div>
+             <div class="faq-item">
+                <button class="faq-question">
+                    What is a DEX aggregator?
+                    <i class="ph ph-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    A DEX aggregator is a platform that sources liquidity from various decentralized exchanges to offer users better prices and lower slippage.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section">
+        <button class="btn-large fade-in">Stop guessing. Take control.</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">1inch<span style="font-size:16px;">™</span></div>
+            </div>
+            <div class="footer-col">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="#">Swap</a></li>
+                    <li><a href="#">Wallet</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Fusion</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Need help?</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Bug Bounty</a></li>
+                </ul>
+            </div>
+            <div class="newsletter">
+                <h4>Get the latest updates</h4>
+                <div class="input-group">
+                    <input type="email" placeholder="Your email">
+                    <button>Subscribe</button>
+                </div>
+                <div style="font-size:12px; color:var(--text-muted); margin-top:10px;">
+                    By subscribing, you agree to our Terms and Privacy Policy.
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <a href="#"><i class="ph ph-discord-logo"></i></a>
+                <a href="#"><i class="ph ph-x-logo"></i></a>
+                <a href="#"><i class="ph ph-telegram-logo"></i></a>
+                <a href="#"><i class="ph ph-github-logo"></i></a>
+            </div>
+            <div class="footer-legal">
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Disclaimers</a>
+            </div>
+            <div>
+                © 2024 1inch Network. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
